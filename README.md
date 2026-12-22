@@ -78,6 +78,7 @@ print("----------------------------------------------------------------------")
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="864" height="600" alt="image" src="https://github.com/user-attachments/assets/ab900685-f6b9-4df5-8310-7f2d6c6ccdca" />
+
 
 ## Result
