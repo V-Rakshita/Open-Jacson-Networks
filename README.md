@@ -82,3 +82,4 @@ print("----------------------------------------------------------------------")
 
 
 ## Result
+Therefore the (a) average number of materials in the system (b) average number of materials in the each conveyor of (c) waiting time of each material in the system (d) waiting time of each material in each conveyor has been calculated
